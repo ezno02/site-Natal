@@ -1,0 +1,24 @@
+h2 {
+    text-align: center;
+    font-size: 3rem;
+    margin: 20px 0;
+}
+
+.cards {
+    grid-template-columns: 1fr;
+    gap: 30px;
+}
+
+.card {
+    background-color: var(--footer);
+    color: white;
+    font-size: 2rem;
+    padding: 30px;
+    border-radius: 10px;
+    border: solid 6px white;
+    transition: all 500ms 20ms ease-in-out;
+}
+
+.card:hover {
+    scale: 1.01;
+}
